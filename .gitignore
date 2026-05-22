@@ -1,0 +1,7 @@
+/marketmetrics.db
+/__pycache__
+.venv
+venv
+.env
+indicators/__pycache__
+app/__pycache__

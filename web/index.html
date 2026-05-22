@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MarketMetrics Local</title>
+    <link rel="stylesheet" href="/web/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">MarketMetrics</div>
+      <label class="control">
+        <span>Symbol</span>
+        <select id="symbolSelect"></select>
+      </label>
+      <div class="segmented" id="timeframeGroup" aria-label="Timeframe"></div>
+      <label class="control compact">
+        <span>Bars</span>
+        <select id="limitSelect">
+          <option value="500">500</option>
+          <option value="1000">1000</option>
+          <option value="1500" selected>1500</option>
+          <option value="3000">3000</option>
+          <option value="5000">5000</option>
+          <option value="all">All</option>
+        </select>
+      </label>
+      <button id="refreshButton" type="button">Refresh</button>
+      <button id="fitButton" type="button">Fit</button>
+      <div class="status" id="statusText">Starting</div>
+    </header>
+
+    <main class="workspace">
+      <section class="chartBlock priceBlock">
+        <div class="chartTitle">
+          <span>Candles</span>
+          <span id="priceMeta"></span>
+        </div>
+        <div class="chartHost" id="priceChart"></div>
+      </section>
+      <section class="chartBlock regimeBlock">
+        <div class="chartTitle">
+          <span>Risk Index</span>
+          <span id="regimeMeta"></span>
+        </div>
+        <div class="chartHost" id="regimeChart"></div>
+      </section>
+    </main>
+
+    <script src="/web/vendor/lightweight-charts.standalone.production.js"></script>
+    <script src="/web/app.js"></script>
+  </body>
+</html>
